@@ -4,4 +4,4 @@
 
  * [Examples](./usage-and-specs/Examples.md)
 
- * [Specifications](./usage-and-specs/specs/Home.md)
+ * [Specifications](./usage-and-specs/specs/Specifications.md)
