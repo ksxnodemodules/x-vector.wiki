@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
- * (Examples)[./usage-and-specs/examples.md]
+ * [Examples](./usage-and-specs/examples.md)
 
- * (Specifications)[./usage-and-specs/specs/home.md]
+ * [Specifications](./usage-and-specs/specs/home.md)
 
