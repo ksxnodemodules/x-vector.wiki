@@ -9,9 +9,78 @@ Returns an object contains:
 
 # `VectorSpace`
 
+## Definition
+
 ```
 class VectorSpace {
-	constructor(class vsuper, VectorIterator iterator, Operations operations);
-	class Vector;
+	public constructor(class vsuper, VectorIteratorCreator iterator, Operations<Scalar> operations);
+	public const class Vector;
+}
+```
+
+## Related
+
+ * [`VectorIteratorCreator`](#vectoriteratorcreator)
+
+ * [`Operations`](#operations)
+
+ * [`Vector`](#vector)
+
+# `Vector`
+
+## Definition
+
+```
+template <class VectorSuper, VectorIteratorCreator iterator, Operations<Scalar> operations>
+class Vector : VectorSuper {
+	public constructor() : VectorSuper();
+	public void add(Vector);
+	public void multiply(Scalar);
+	public Vector dot(Vector) const;
+	public void assign(Vector);
+	public static Vector sum2v(Vector, Vector);
+	public static Vector sum(Vector ...);
+	public static Vector multiply(Vector, Scalar);
+	public static Scalar dot2v(Vector, Vector);
+	public static Scalar dot(Vector ...);
+	public static void assign(Vector &, Vector);
+	public static Vector create(...);
+}
+```
+
+## Related
+
+ * [`VectorIteratorCreator`](#vectoriteratorcreator)
+
+ * [`Operations`](#operations)
+
+# `VectorIteratorCreator`
+
+## Definition
+
+```
+either VectorIteratorCreator {
+	unsigned int,
+	function<VectorIterator, void>
+}
+struct VectorIterator {
+	bool keepgoing() const;
+	void forward();
+}
+```
+
+# `Operations`
+
+## Definition
+
+```
+template <class Scalar>
+struct Operations {
+	const function<Scalar, void, Scalar, Scalar> plus,
+	const function<Scalar, void, Scalar, Scalar> times,
+	const Scalar zero,
+	const Scalar one,
+	const function<bool, void, Scalar> finite,
+	const function<bool, void, Scalar> nonzero
 }
 ```
