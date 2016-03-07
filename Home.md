@@ -4,12 +4,8 @@
 
 x-vector is a npm package which is used to create coordinate-like vector-space
 
-## Table of Contents
+## About this wiki
 
- * [Requirements](./Requirements.md)
-  - [Syntax](./Requirements.md#syntax)
-  - [Built-in methods](./Requirements.md#built-in-methods)
+These pages are primarily intended for those who wish to learn to use x-vector package, or contribute to the project
 
- * [Usage and Specifications](./Usage-and-Specifications.md)
-  - [Examples](./usage-and-specs/Examples.md)
-  - [Specifications](./usage-and-specs/specs/Specifications.md)
+Please refers to the sidebar for more details
