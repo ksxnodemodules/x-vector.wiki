@@ -1,7 +1,7 @@
 # Table of Contents
 
 ## Home page
- * [[Home]]
+ * [Welcome](./Home)
 
 ## Usage
  * [[Requirements]]
