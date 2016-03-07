@@ -3,6 +3,8 @@
 ## Home page
 
  [**Welcome**](./Home)
+  * [About x-vector](./Home#about-x-vector)
+  * [About wiki](./Home#about-this-wiki)
 
 ## Usage
 
