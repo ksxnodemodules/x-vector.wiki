@@ -6,4 +6,5 @@
 ## Usage
  * [[Requirements]]
  * [[Examples]]
+  - [Euclidean vector](./Examples#euclidean-vector)
  * [[Specifications]]
