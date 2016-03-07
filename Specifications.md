@@ -9,6 +9,8 @@ Returns an object contains:
 
 # `VectorSpace`
 
+ * Source code: [vector-space.js](https://github.com/ksxnodemodules/x-vector/blob/v0.0.4/vector-space.js)
+
 ## Definition
 
 ```
