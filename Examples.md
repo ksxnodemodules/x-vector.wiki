@@ -1,6 +1,5 @@
-# Examples
 
-## Euclidean vector
+# Euclidean vector
 
 ```javascript
 
