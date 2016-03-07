@@ -11,3 +11,5 @@
  * [[Examples]]
   - [Euclidean vector](./Examples#euclidean-vector)
  * [[Specifications]]
+  - [`require('x-vector')`](./Specifications#requirex-vector)
+  - [`VectorSpace`](./Specifications#vectorspace)
