@@ -3,9 +3,9 @@
 
 Returns an object contains:
  - Class [`VectorSpace`](#vectorspace)
- - Constant [operations](#operations) object `BITS_OPERATIONS`
- - Constant [operations](#operations) object `BOOLEAN_OPERATIONS`
- - Constant [operations](#operations) object `NUMBER_OPERATIONS`
+ - Constant [operations](#operations) object [`BITS_OPERATIONS`](https://github.com/ksxnodemodules/x-vector/blob/v0.0.4/operations/bits-operations.js)
+ - Constant [operations](#operations) object [`BOOLEAN_OPERATIONS`](https://github.com/ksxnodemodules/x-vector/blob/v0.0.4/operations/boolean-operations.js)
+ - Constant [operations](#operations) object [`NUMBER_OPERATIONS`](https://github.com/ksxnodemodules/x-vector/blob/v0.0.4/operations/number-operations.js)
 
 # `VectorSpace`
 
