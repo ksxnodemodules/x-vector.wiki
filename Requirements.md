@@ -22,3 +22,8 @@
 
  * ECMAScript 5 supports
 
+## Node
+
+ * Version >= 5.0.0
+
+ * Flag `--es-staging`

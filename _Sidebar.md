@@ -5,6 +5,8 @@
 
 ## Usage
  * [[Requirements]]
+  - [Syntax](./Requirements#syntax)
+  - [Built-in methods](./Requirements#built-in-methods)
  * [[Examples]]
   - [Euclidean vector](./Examples#euclidean-vector)
  * [[Specifications]]
