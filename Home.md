@@ -1,6 +1,6 @@
 # Welcome to the x-vector wiki!
 
-Package version: [v0.0.4](https://github.com/ksxnodemodules/x-vector/tree/v0.0.4)
+Package version: [v0.0.5](https://github.com/ksxnodemodules/x-vector/tree/v0.0.5)
 
 ## About x-vector
 
