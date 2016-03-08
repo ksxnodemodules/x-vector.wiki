@@ -78,11 +78,11 @@ struct VectorIterator {
 ```
 template <class Scalar>
 struct Operations {
-	const function<Scalar, void, Scalar, Scalar> plus,
-	const function<Scalar, void, Scalar, Scalar> times,
-	const either {function<Scalar>, Scalar} zero,
-	const either {function<Scalar>, Scalar} one,
-	const function<bool, void, Scalar> finite,
-	const function<bool, void, Scalar> nonzero
+	function<Scalar, void, Scalar, Scalar> plus,
+	function<Scalar, void, Scalar, Scalar> times,
+	either {function<Scalar>, Scalar} zero,
+	either {function<Scalar>, Scalar} one,
+	optional function<bool, void, Scalar> finite,
+	optional function<bool, void, Scalar> nonzero
 }
 ```
