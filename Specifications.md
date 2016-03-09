@@ -80,8 +80,8 @@ template <class Scalar>
 struct Operations {
 	function<Scalar, void, Scalar, Scalar> plus,
 	function<Scalar, void, Scalar, Scalar> times,
-	either {function<Scalar>, Scalar} zero,
-	either {function<Scalar>, Scalar} one,
+	function<Scalar> zero,
+	function<Scalar> one,
 	optional function<bool, void, Scalar> finite,
 	optional function<bool, void, Scalar> nonzero
 }
